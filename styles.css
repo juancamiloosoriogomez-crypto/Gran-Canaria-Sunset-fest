@@ -1,0 +1,112 @@
+
+       /*estilos generales*/
+
+       body {
+            background-color: #fff3e0;
+            color: #333333;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+        /*cabecera*/
+        header {
+            background-color: #6a1b9a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        /*menu*/
+        nav {
+            background-color: #ff9800;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+        }
+
+        main {
+            width: 90%;
+            margin: auto;
+        }
+
+        section {
+            margin-top: 30px;
+        }
+
+        h2 {
+            color: #6a1b9a;
+        }
+
+        h3 {
+            color: #e65100;
+        }
+
+        article {
+            background-color: white;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        img {
+            width: 300px;
+            max-width: 100%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th {
+            background-color: #6a1b9a;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        aside {
+            background-color: #ffe0b2;
+            padding: 15px;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+        }
+
+        input, select, textarea {
+            margin-top: 5px;
+            margin-bottom: 10px;
+            padding: 8px;
+        }
+
+        button {
+            background-color: #6a1b9a;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+        /*pie de página*/
+        footer {
+            background-color: #6a1b9a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: white;
+        }
+
+   
