@@ -1,118 +1,175 @@
 
-       /*estilos generales*/
+/* =================================
+   APARTADO 1: ESTILOS GENERALES
+================================= */
 
-       body {
-            background-color: #fff3e0;
-            color: #333333;
-            font-family: Arial, sans-serif;
-            font-size: 16px;
-        }
-        /*cabecera*/
-        header {
-            background-color: #6a1b9a;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-        /*menu*/
-        nav {
-            background-color: #ff9800;
-            padding: 10px;
-            text-align: center;
-        }
+body {
+    background-color: #fff3e0;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
 
-        nav a {
-            color: white;
-            margin: 10px;
-        }
+/* CABECERA */
 
-        main {
-            width: 90%;
-            margin: auto;
-        }
+header {
+    grid-area: header;
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+}
 
-        section {
-            margin-top: 30px;
-        }
+/* MENÚ CON FLEXBOX */
 
-        h2 {
-            color: #6a1b9a;
-        }
+nav {
+    grid-area: nav;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #ff9800;
+    padding: 15px;
+    border-radius: 10px;
+}
 
-        h3 {
-            color: #e65100;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+}
 
-        article {
-            background-color: white;
-            padding: 15px;
-            margin: 20px 0;
-        }
+/* CONTENIDO PRINCIPAL */
 
-        img {
-            width: 300px;
-            max-width: 100%;
-        }
+main {
+    grid-area: main;
+    width: 100%;
+    margin: 0;
+    min-width: 0;
+}
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background-color: white;
-        }
+/* SECCIONES */
 
-        th {
-            background-color: #6a1b9a;
-            color: white;
-        }
+section {
+    margin-top: 30px;
+}
 
-        th, td {
-            border: 1px solid black;
-            padding: 10px;
-        }
+h2 {
+    color: #6a1b9a;
+}
 
-        aside {
-            background-color: #ffe0b2;
-            padding: 15px;
-        }
+h3 {
+    color: #e65100;
+}
 
-        form {
-            background-color: white;
-            padding: 20px;
-        }
+/* ARTÍCULOS */
 
-        fieldset {
-            margin-bottom: 20px;
-        }
+article {
+    background-color: white;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
 
-        input, select, textarea {
-            margin-top: 5px;
-            margin-bottom: 10px;
-            padding: 8px;
-        }
+/* IMÁGENES */
 
-        button {
-            background-color: #6a1b9a;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-        }
-        /*pie de página*/
-        footer {
-            background-color: #6a1b9a;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-        }
+img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
 
-        footer a {
-            color: white;
-        }
+/* TABLA */
 
-        /* ORGANIZACIÓN PRINCIPAL CON GRID */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #6a1b9a;
+    color: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* ZONAS LATERALES */
+
+.aside-izquierdo,
+.aside-derecho {
+    background-color: #ffe0b2;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px gray;
+}
+
+.aside-izquierdo {
+    grid-area: izquierdo;
+}
+
+.aside-derecho {
+    grid-area: derecho;
+}
+
+/* FORMULARIO */
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px gray;
+}
+
+fieldset {
+    margin-bottom: 20px;
+}
+
+input, select, textarea {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+/* BOTÓN */
+
+button {
+    background-color: #6a1b9a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    grid-area: footer;
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+footer a {
+    color: white;
+}
+
+/* =================================
+   APARTADO 2: ORGANIZACIÓN CON GRID
+================================= */
 
 body {
     display: grid;
+
     grid-template-areas:
         "header header header"
         "nav nav nav"
@@ -123,34 +180,21 @@ body {
 
     gap: 20px;
 }
-   
-/* ÁREAS DEL GRID */
 
-header {
-    grid-area: header;
+/* =================================
+   APARTADO 3 Y 4: DISEÑO Y EFECTOS
+================================= */
+
+/* EFECTO AL PASAR EL RATÓN POR EL MENÚ */
+
+nav a:hover {
+    text-decoration: underline;
 }
 
-nav {
-    grid-area: nav;
-}
-
-.aside-izquierdo {
-    grid-area: izquierdo;
-}
-
-main {
-    grid-area: main;
-}
-
-.aside-derecho {
-    grid-area: derecho;
-}
-
-footer {
-    grid-area: footer;
-}
+/* ADAPTACIÓN A PANTALLAS PEQUEÑAS= */
 
 @media (max-width: 700px) {
+
     body {
         grid-template-areas:
             "header"
@@ -162,4 +206,5 @@ footer {
 
         grid-template-columns: 1fr;
     }
+
 }
