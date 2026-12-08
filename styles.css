@@ -208,3 +208,126 @@ nav a:hover {
     }
 
 }
+
+/* GALERÍA DE ARTISTAS */
+#artistas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+#artistas h2 {
+    grid-column: 1 / -1;
+}
+
+#artistas article {
+    margin: 0;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+#artistas img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+/* TABLA DE PROGRAMACIÓN */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #6a1b9a;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Filas alternas */
+tbody tr:nth-child(even) {
+    background-color: #f3e5f5;
+}
+
+/* FORMULARIO */
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form input[type="checkbox"],
+form input[type="radio"] {
+    width: auto;
+}
+
+form button {
+    background-color: #6a1b9a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* EFECTOS VISUALES */
+
+/* Efecto al pasar el ratón por el menú */
+nav a:hover {
+    text-decoration: underline;
+    color: #4a148c;
+}
+
+/* Transición y aumento de las tarjetas */
+#artistas article {
+    transition: transform 0.3s;
+}
+
+#artistas article:hover {
+    transform: scale(1.03);
+}
+
+/* Efecto al pasar el ratón por las filas */
+tbody tr:hover {
+    background-color: #ffe0b2;
+}
+
+/* ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 700px) {
+    #artistas {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
